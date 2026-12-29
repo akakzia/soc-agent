@@ -1,0 +1,31 @@
+[project]
+name = "soc-agent"
+version = "0.1.0"
+description = "An LLM agent that triages security alerts by querying logs and mapping evidence to MITRE ATT&CK."
+readme = "README.md"
+authors = [{ name = "Ahmed Akakzia" }]
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "litellm>=1.115.1",
+    "mcp[cli]>=2.4.1",
+    "pydantic>=2.14.4",
+    "rank-bm25>=0.2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.7,<0.11"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

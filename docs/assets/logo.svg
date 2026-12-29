@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="soc-agent logo: a shield with a magnifying glass over log lines, one flagged">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0b1626"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <clipPath id="lens">
+      <circle cx="88" cy="88" r="38"/>
+    </clipPath>
+  </defs>
+
+  <!-- shield -->
+  <path d="M100 10 L172 36 V92 C172 140 140 172 100 190 C60 172 28 140 28 92 V36 Z"
+        fill="url(#shield)" stroke="url(#rim)" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- log stream behind the glass -->
+  <g fill="#5eead4" opacity="0.28">
+    <rect x="48" y="58" width="74" height="6" rx="3"/>
+    <rect x="48" y="72" width="56" height="6" rx="3"/>
+    <rect x="48" y="100" width="66" height="6" rx="3"/>
+    <rect x="48" y="114" width="48" height="6" rx="3"/>
+    <rect x="48" y="128" width="70" height="6" rx="3"/>
+  </g>
+
+  <!-- lens: the same lines, magnified, one flagged -->
+  <circle cx="88" cy="88" r="38" fill="#0b1626"/>
+  <g clip-path="url(#lens)">
+    <rect x="52" y="60" width="80" height="8" rx="4" fill="#5eead4" opacity="0.55"/>
+    <rect x="52" y="74" width="60" height="8" rx="4" fill="#5eead4" opacity="0.55"/>
+    <rect x="44" y="88" width="90" height="10" rx="5" fill="#f59e0b"/>
+    <rect x="52" y="104" width="70" height="8" rx="4" fill="#5eead4" opacity="0.55"/>
+    <rect x="52" y="118" width="50" height="8" rx="4" fill="#5eead4" opacity="0.55"/>
+  </g>
+  <circle cx="88" cy="88" r="38" fill="none" stroke="url(#rim)" stroke-width="7"/>
+
+  <!-- handle -->
+  <line x1="116" y1="116" x2="146" y2="146" stroke="url(#rim)" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- agent spark -->
+  <path d="M146 52 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z" fill="#f59e0b"/>
+</svg>

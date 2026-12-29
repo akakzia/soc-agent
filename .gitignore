@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------- secrets
+# API keys (GEMINI_API_KEY, OPENAI_API_KEY, OPENROUTER_API_KEY, ...)
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------- data
+# Downloaded datasets: OTRF recordings, ATT&CK STIX file, AIT alerts.
+# They are large and re-downloadable; document the commands in the README.
+data/
+*.zip
+
+# DuckDB databases (soc.duckdb, soc_injected.duckdb, ait.duckdb) and their WAL files
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# Agent transcripts and benchmark scratch output.
+# Commit curated results tables instead.
+runs/
+
+# ---------------------------------------------------------------- fine-tuning
+triage-lora/
+mini_train.jsonl
+mini_valid.jsonl
+train.log
+*.safetensors
+*.bin
+*.gguf
+wandb/
+
+# ---------------------------------------------------------------- python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments (.venv from uv; t/ and s/ from the GPU machine)
+.venv/
+venv/
+/t/
+/s/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------- editors & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
